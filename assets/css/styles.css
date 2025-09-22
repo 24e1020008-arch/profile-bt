@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #0077b6;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+.sidebar .profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* căn giữa theo chiều ngang */
+  text-align: center;  /* căn chữ giữa */
+}
+
+.content {
+  background-image: url("https://i.pinimg.com/1200x/b9/85/e6/b985e62e1f362a9d5717b635b58939cc.jpg");
+  background-size: cover;      /* Ảnh phủ kín */
+  background-position: center; /* Canh giữa */
+  background-repeat: no-repeat;/* Không lặp lại */
+  padding: 40px;
+  min-height: 100vh;           /* Đảm bảo chiếm toàn màn hình */
+  color: #000;                 /* Chữ vẫn rõ (cậu có thể chỉnh lại nếu cần) */
+  backdrop-filter: blur(2px);  /* Làm mờ nhẹ nền phía sau chữ (tùy chọn) */
+}
+
+.sidebar .profile img {
+  width: 160px;
+  height: 200px;
+  border-radius: 8px; /* hình chữ nhật bo góc nhẹ */
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.sidebar p {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  width: 100%;
+}
+
+.sidebar nav ul li {
+  margin: 10px 0;
+}
+
+.sidebar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.sidebar nav ul li a:hover {
+  background: #0096c7;
+}
+
+.social-links {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Content */
+.content {
+  margin-left: 250px;
+  padding: 40px;
+  flex: 1;
+}
+
+.content section {
+  margin-bottom: 60px;
+}
+
+.content h1 {
+  font-size: 36px;      /* chữ to hơn */
+  margin-bottom: 30px;  /* khoảng cách dưới rộng hơn */
+  color: #0077b6;
+  text-align: center;   /* căn giữa ngang */
+}
+
+.content h2 {
+  font-size: 22px;
+  margin: 20px 0 10px;
+  color: #023e8a;
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* luôn chia làm 2 cột */
+  gap: 20px;
+}
+
+.card {
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card i {
+  font-size: 30px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.social-links {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.social-links a {
+  font-size: 1.8em;
+  margin: 0 10px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #4cafef; /* đổi màu khi rê chuột */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .sidebar .profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .sidebar nav ul {
+    display: flex;
+    gap: 15px;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}
+
+
